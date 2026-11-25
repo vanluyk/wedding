@@ -147,6 +147,44 @@
       border-radius: 0 0 1rem 1rem;
     }
 
+    .welcome-message {
+      width: min(100%, 76rem);
+      margin: 1.5rem auto 0;
+      padding: clamp(2rem, 5vw, 3.5rem) clamp(1.25rem, 5vw, 4rem);
+      border-top: 1px solid rgba(212, 175, 106, 0.3);
+      border-radius: 1rem 1rem 0 0;
+      background: rgba(18, 17, 15, 0.18);
+      text-align: left;
+    }
+
+    .welcome-message p {
+      max-width: 46rem;
+      margin: 0 auto 1.25rem;
+      color: var(--muted);
+      font-size: 1.05rem;
+      line-height: 1.75;
+    }
+
+    .welcome-message p:last-of-type {
+      margin-bottom: 0;
+    }
+
+    .welcome-message .email {
+      margin-top: -0.75rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .welcome-message a {
+      color: var(--gold-soft);
+      text-decoration-thickness: 1px;
+      text-underline-offset: 0.18em;
+    }
+
+    .welcome-message .signature {
+      margin-top: 1.75rem;
+      color: var(--gold-soft);
+    }
+
     .story-link p {
       display: flex;
       align-items: center;
@@ -227,6 +265,37 @@
         font-size: 0.96rem;
         line-height: 1.55;
       }
+
+      .welcome-message {
+        margin-top: 0.75rem;
+        padding: 1.5rem 1.1rem;
+        border-radius: 0.75rem 0.75rem 0 0;
+      }
+
+      .welcome-message p {
+        margin-top: 0;
+        margin-bottom: 1rem;
+        font-size: 0.96rem;
+        line-height: 1.65;
+        text-align: left;
+      }
+
+      .welcome-message p:last-of-type {
+        margin-bottom: 0;
+      }
+
+      .welcome-message .email {
+        margin-top: -0.5rem;
+      }
+
+      .welcome-message .signature {
+        margin-top: 1.25rem;
+        text-align: center;
+      }
+
+      .story-link {
+        margin-top: 0.75rem;
+      }
     }
   </style>
 </head>
@@ -247,6 +316,14 @@
       <!-- <p>Trouble connecting? Contact [name] at [phone/email].</p> -->
     </div>
   </main>
+
+  <section class="welcome-message" aria-label="A note for our guests">
+    <p>Hello to our friends and family! Thank you for visiting our site and for considering making us part of your New Year's Eve plans.</p>
+    <p>A live stream of our ceremony certainly doesn't replace a large wedding where both of our universes can collide under one roof. We considered every option, but both kept landing on a small city hall ceremony on New Year's Eve.</p>
+    <p>The Registry Department at Boston City Hall offers a 15-minute ceremony with the Justice of the Peace, and provides a link to share a live stream. We would love for you to join us that way and, if you feel inspired, we'd also love a letter from you that we can open on the day. There's no pressure at all. Short and sweet is perfect, and email is fine!</p>
+    <p class="email"><a href="mailto:JandK.dec312026@gmail.com">JandK.dec312026@gmail.com</a></p>
+    <p class="signature">With love and gratitude,<br>Katie and Joseph</p>
+  </section>
 
   <div class="story-link">
     <p>Want to get to know us?<a href="story.html">Our story</a></p>
