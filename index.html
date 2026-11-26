@@ -37,6 +37,26 @@
       letter-spacing: 0.04em;
     }
 
+    .site-nav {
+      width: min(100%, 76rem);
+      margin: 0 auto 1rem;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+      padding: 0.5rem;
+    }
+
+    .site-nav a {
+      color: var(--gold-soft);
+      font-size: 0.8rem;
+      letter-spacing: 0.08em;
+      text-decoration: none;
+      text-transform: uppercase;
+      border-bottom: 1px solid rgba(212, 175, 106, 0.5);
+      padding-bottom: 0.15rem;
+    }
+
     .hero {
       width: min(100%, 76rem);
       min-height: min(82vh, 48rem);
@@ -300,6 +320,12 @@
   </style>
 </head>
 <body>
+  <nav class="site-nav" aria-label="Main navigation">
+    <a href="index.html">Home</a>
+    <a href="story.html">Our story</a>
+    <a href="gifts.html">Gifts</a>
+  </nav>
+
   <main class="hero">
     <img class="hero-photo" src="assets/PXL_20260306_104440753.MP~2.jpg" alt="Katie and Joseph together" />
     <div class="card">
